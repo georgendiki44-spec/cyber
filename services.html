@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Services | CyberNear</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+
+<header>
+    <div class="navbar">
+        <a href="index.html" class="logo">CyberNear</a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#services">Services</a>
+            <a href="index.html#cybers">Find Cybers</a>
+            <a href="index.html#about">About</a>
+            <a href="login.html">Log in</a>
+        </nav>
+        <a href="register.html" class="nav-button">Register</a>
+    </div>
+</header>
+
+<main class="services-main">
+
+    <div class="section-header">
+        <h1>Cyber Services</h1>
+        <p>Explore the services available at cyber cafés.</p>
+    </div>
+
+    <!-- PRINTING -->
+    <section class="service-detail" id="printing">
+        <h2>Printing Services</h2>
+
+        <p>
+            Print assignments, reports, certificates and other documents.
+        </p>
+
+        <h3>Available options</h3>
+        <ul>
+            <li>Black and white printing</li>
+            <li>Colour printing</li>
+            <li>Single-sided and double-sided printing</li>
+        </ul>
+
+        <form class="service-form" action="#" method="get">
+            <label for="print-name">Your Name</label>
+            <input type="text" id="print-name" name="name" required>
+
+            <label for="print-cyber">Select Cyber</label>
+            <select id="print-cyber" name="cyber" required>
+                <option value="">Choose a cyber</option>
+                <option>Digital Point Cyber</option>
+                <option>Smartlink Cyber</option>
+                <option>TechWorld Cyber</option>
+            </select>
+
+            <label for="print-type">Printing Type</label>
+            <select id="print-type" name="type">
+                <option>Black and White</option>
+                <option>Colour</option>
+            </select>
+
+            <label for="print-pages">Number of Pages</label>
+            <input type="number" id="print-pages" name="pages" min="1">
+
+            <label for="print-instructions">Additional Instructions</label>
+            <textarea id="print-instructions" name="instructions" rows="4"></textarea>
+
+            <button type="submit">Submit Request</button>
+        </form>
+    </section>
+
+    <!-- PHOTOCOPYING -->
+    <section class="service-detail" id="photocopying">
+        <h2>Photocopying Services</h2>
+
+        <p>Make copies of documents and important papers.</p>
+
+        <ul>
+            <li>Black and white photocopying</li>
+            <li>Colour photocopying</li>
+            <li>Multiple document copies</li>
+        </ul>
+
+        <form class="service-form" action="#" method="get">
+            <label for="copy-name">Your Name</label>
+            <input type="text" id="copy-name" name="name" required>
+
+            <label for="copy-cyber">Select Cyber</label>
+            <select id="copy-cyber" name="cyber" required>
+                <option value="">Choose a cyber</option>
+                <option>Digital Point Cyber</option>
+                <option>Smartlink Cyber</option>
+                <option>TechWorld Cyber</option>
+            </select>
+
+            <label for="copy-number">Number of Copies</label>
+            <input type="number" id="copy-number" name="copies" min="1">
+
+            <button type="submit">Submit Request</button>
+        </form>
+    </section>
+
+    <!-- SCANNING -->
+    <section class="service-detail" id="scanning">
+        <h2>Scanning Services</h2>
+
+        <p>Convert physical documents into digital files.</p>
+
+        <ul>
+            <li>PDF document scanning</li>
+            <li>Image scanning</li>
+            <li>Document digitisation</li>
+        </ul>
+
+        <form class="service-form" action="#" method="get">
+            <label for="scan-name">Your Name</label>
+            <input type="text" id="scan-name" name="name" required>
+
+            <label for="scan-cyber">Select Cyber</label>
+            <select id="scan-cyber" name="cyber" required>
+                <option value="">Choose a cyber</option>
+                <option>Digital Point Cyber</option>
+                <option>Smartlink Cyber</option>
+                <option>TechWorld Cyber</option>
+            </select>
+
+            <label for="scan-format">Preferred Format</label>
+            <select id="scan-format" name="format">
+                <option>PDF</option>
+                <option>JPG</option>
+                <option>PNG</option>
+            </select>
+
+            <button type="submit">Submit Request</button>
+        </form>
+    </section>
+
+    <!-- TYPING -->
+    <section class="service-detail" id="typing">
+        <h2>Typing Services</h2>
+
+        <p>Get assistance with typing and formatting documents.</p>
+
+        <ul>
+            <li>Assignments and reports</li>
+            <li>Letters and applications</li>
+            <li>Document formatting</li>
+        </ul>
+
+        <form class="service-form" action="#" method="get">
+            <label for="typing-name">Your Name</label>
+            <input type="text" id="typing-name" name="name" required>
+
+            <label for="typing-cyber">Select Cyber</label>
+            <select id="typing-cyber" name="cyber" required>
+                <option value="">Choose a cyber</option>
+                <option>Digital Point Cyber</option>
+                <option>Smartlink Cyber</option>
+                <option>TechWorld Cyber</option>
+            </select>
+
+            <label for="typing-type">Document Type</label>
+            <input type="text" id="typing-type" name="document_type">
+
+            <label for="typing-instructions">Instructions</label>
+            <textarea id="typing-instructions" name="instructions" rows="4"></textarea>
+
+            <button type="submit">Submit Request</button>
+        </form>
+    </section>
+
+    <!-- INTERNET -->
+    <section class="service-detail" id="internet">
+        <h2>Internet Access</h2>
+
+        <p>
+            Access computers and internet services at a cyber café
+            for browsing, research, learning and other online activities.
+        </p>
+
+        <a href="index.html#cybers" class="primary-link">
+            Find a Cyber
+        </a>
+    </section>
+
+    <!-- ONLINE SERVICES -->
+    <section class="service-detail" id="online">
+        <h2>Online Services</h2>
+
+        <p>
+            Get assistance with online applications and digital services.
+        </p>
+
+        <ul>
+            <li>Online applications</li>
+            <li>Account registration assistance</li>
+            <li>Online document submissions</li>
+            <li>General internet-based services</li>
+        </ul>
+
+        <form class="service-form" action="#" method="get">
+            <label for="online-name">Your Name</label>
+            <input type="text" id="online-name" name="name" required>
+
+            <label for="online-cyber">Select Cyber</label>
+            <select id="online-cyber" name="cyber" required>
+                <option value="">Choose a cyber</option>
+                <option>Digital Point Cyber</option>
+                <option>Smartlink Cyber</option>
+                <option>TechWorld Cyber</option>
+            </select>
+
+            <label for="online-type">Type of Application</label>
+            <input type="text" id="online-type" name="application">
+
+            <label for="online-info">Additional Information</label>
+            <textarea id="online-info" name="information" rows="4"></textarea>
+
+            <button type="submit">Submit Request</button>
+        </form>
+    </section>
+
+    <!-- LAMINATION -->
+    <section class="service-detail" id="lamination">
+        <h2>Lamination Services</h2>
+        <p>Protect frequently used documents from spills, wear and tearing.</p>
+        <ul>
+            <li>Certificate and ID lamination</li>
+            <li>Small and large document sizes</li>
+            <li>Gloss or matte finish, where available</li>
+        </ul>
+        <a href="index.html#cybers" class="primary-link">Find a Cyber</a>
+    </section>
+
+    <!-- BINDING -->
+    <section class="service-detail" id="binding">
+        <h2>Document Binding</h2>
+        <p>Have reports, assignments and project documents neatly finished.</p>
+        <ul>
+            <li>Comb and spiral binding</li>
+            <li>Report and project binding</li>
+            <li>Cover pages and document finishing</li>
+        </ul>
+        <a href="index.html#cybers" class="primary-link">Find a Cyber</a>
+    </section>
+
+    <!-- PASSPORT PHOTOS -->
+    <section class="service-detail" id="passport-photos">
+        <h2>Passport Photos</h2>
+        <p>Get photos taken and printed for identification and applications.</p>
+        <ul>
+            <li>Passport-size photo printing</li>
+            <li>Digital photo copies</li>
+            <li>Photo resizing for application requirements</li>
+        </ul>
+        <a href="index.html#cybers" class="primary-link">Find a Cyber</a>
+    </section>
+
+    <!-- CV DESIGN -->
+    <section class="service-detail" id="cv-design">
+        <h2>CV Design and Formatting</h2>
+        <p>Prepare a clear, professional CV or improve the layout of an existing one.</p>
+        <ul>
+            <li>CV typing and formatting</li>
+            <li>Cover letter preparation</li>
+            <li>Printing and digital copies</li>
+        </ul>
+        <a href="index.html#cybers" class="primary-link">Find a Cyber</a>
+    </section>
+
+</main>
+
+<footer>
+    <h2>CyberNear</h2>
+    <p>Find cyber services near you.</p>
+    <p class="copyright">© 2026 CyberNear. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
